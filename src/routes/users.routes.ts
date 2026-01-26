@@ -1,14 +1,14 @@
 // get user profiles, get own bio, patch own bio, delete own account, etc.
 
 import { Router } from "express"
-import { requireAuth } from "../middlewares/auth.middleware"
+import { requireAuth } from "../middlewares/auth/auth.middleware.js"
 import {
   getOwnProfileController,
   updateOwnProfileController,
   deleteOwnAccountController,
   getUserProfileController,
 } from "../controllers/user.controllers.js"
-import { validate } from "../middlewares/validate.middleware.js"
+import { validate } from "../middlewares/shared/validate.middleware.js"
 import { updateUserSchema } from "../validators/users.validator.js"
 
 const router = Router()

@@ -5,9 +5,9 @@ import {
   signinController,
   oauthController,
   meController,
-} from "../controllers/auth.controller.js"
-import { requireAuth } from "../middlewares/auth.middleware.js"
-import { validate } from "../middlewares/validate.middleware.js"
+} from "../controllers/auth/auth.controller.js"
+import { requireAuth } from "../middlewares/auth/auth.middleware.js"
+import { validate } from "../middlewares/shared/validate.middleware.js"
 import {
   signupSchema,
   signinSchema,
